@@ -1,190 +1,91 @@
-# 🚀 DataLens AI
-### Intelligent Data Analytics & Visualization Platform
+# Data Analytics Platform
 
-**Transform Raw Data into Meaningful Insights.**
+A React + TypeScript web application for exploring datasets and presenting information through interactive visualizations.
 
-DataLens AI is a modern data analytics platform designed to simplify data analysis through intelligent insights, interactive visualizations, and a clean user experience.
+> **Note:** The repository's installed dependencies include CSV parsing, Excel workbook handling, Plotly visualizations, and Supabase client support. AI-powered analysis should only be described as available when a working AI service or backend is configured and included in this repository.
 
-It aims to help users explore datasets, understand patterns, visualize information, and make data-driven decisions efficiently.
-
----
-
-## 🌟 Key Features
-
-- 📂 **Data Upload:** Upload and explore your datasets.
-- 📊 **Interactive Visualizations:** Present data through interactive charts and graphs.
-- 🤖 **AI-Powered Analytics:** Designed to make data exploration and insight generation smarter.
-- 📈 **Data Insights:** Understand trends, patterns, and relationships in your data.
-- 🎨 **Modern UI:** Clean, responsive, and user-friendly interface.
-- ⚡ **Fast Performance:** Built with modern frontend technologies.
-- 📉 **Data Visualization:** Use interactive charts to understand complex information.
-
----
-
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| React.js | Frontend development |
-| TypeScript | Type-safe development |
-| Vite | Fast development environment |
-| Plotly.js | Interactive data visualization |
-| CSS | Styling and responsive design |
-| JavaScript | Application functionality |
-| npm | Package management |
+| React | User interface |
+| TypeScript | Type-safe application code |
+| Vite | Development server and build tool |
+| Plotly.js | Interactive charts |
+| Papa Parse | CSV parsing |
+| SheetJS (xlsx) | Excel workbook parsing |
+| Supabase JS | Supabase client integration |
+| Lucide React | Icon components |
 
----
+## Getting Started
 
-## 📁 Project Structure
+### Prerequisites
 
-```text
-DataLens-AI/
-│
-├── public/
-│
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── assets/
-│   ├── lib/
-│   ├── App.tsx
-│   └── main.tsx
-│
-├── index.html
-├── package.json
-├── package-lock.json
-├── tsconfig.json
-├── vite.config.ts
-└── README.md
-```
+- Node.js (LTS recommended)
+- npm
 
-*Note: The directory structure above is illustrative. Actual folders may differ depending on your project.*
-
----
-
-## 💻 Installation & Setup
-
-Follow these steps to run DataLens AI on your local machine.
-
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
-https://github.com/iamsudeeprathod-sudo/data_analyzing_tool.git 
+git clone https://github.com/iamsudeeprathod-sudo/data_analyzing_tool.git
 ```
 
-### 2. Navigate to the Project Directory
+### 2. Open the project folder
 
 ```bash
-cd DataLens-AI
+cd data_analyzing_tool
 ```
 
-### 3. Install Dependencies
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Start the Development Server
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-### 5. Open in Browser
+Open the local URL printed by Vite in your terminal (usually `http://localhost:5173`).
 
-Visit:
+## Available Scripts
 
-```text
-http://localhost:5173
-```
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+| `npm run typecheck` | Run the TypeScript project type check |
 
-Your DataLens AI application should now be running locally!
+## Environment Configuration
 
----
+If the application uses Supabase or any external service, configure its public project URL and public client key using the environment variable names expected by the application. Keep private service-role keys and other secrets out of browser code and out of Git.
 
-## 🏗️ Build for Production
+Do not commit your local `.env` files.
 
-To create an optimized production build:
+## Project Structure
+
+The source directory is expected to contain the React application. Refer to the actual repository tree for the current component and module layout; this README intentionally avoids documenting folders that have not been verified.
+
+## Production Build
 
 ```bash
 npm run build
-```
-
-To preview the production build:
-
-```bash
 npm run preview
 ```
 
----
+## Developer
 
-## 📸 Application Preview
+**Sudeep Rathod**  
+Aspiring Data Analyst | Developer
 
-Add screenshots of your application here.
+## Contributions
 
-```markdown
-![DataLens AI Dashboard](screenshots/dashboard.png)
-```
+Suggestions and improvements are welcome. Please open an issue to discuss a significant change before submitting a pull request.
 
-Suggested screenshots:
-- Main Dashboard
-- Data Upload Interface
-- Analytics Dashboard
-- Interactive Charts
-- Data Insights
+## License
 
----
-
-## 🎯 Project Objectives
-
-The main objectives of DataLens AI are:
-
-- Simplify the data analysis process.
-- Make data visualization accessible.
-- Help users identify meaningful patterns.
-- Improve the presentation of analytical results.
-- Support smarter, data-driven decision-making.
-
----
-
-## 🔮 Future Enhancements
-
-- Advanced AI-powered data analysis.
-- Automated data cleaning.
-- Predictive analytics and forecasting.
-- Natural language data querying.
-- Export analytical reports to PDF and Excel.
-- Advanced dashboard customization.
-- Real-time data analytics.
-
----
-
-## 👨‍💻 Developer
-
-**Developed by: Sudeep Rathod**
-
-Aspiring Data Analyst | Developer | Technology Enthusiast
-
-Interested in building intelligent applications, exploring data, and developing solutions using modern technologies.
-
----
-
-## 🤝 Contributions
-
-Contributions, suggestions, and feedback are welcome!
-
-If you have ideas to improve DataLens AI, feel free to open an issue or submit a pull request.
-
----
-
-## 📄 License
-
-This project is available for educational and development purposes.
-
----
-
-### ⭐ Support
-
-If you find DataLens AI interesting, consider giving this repository a ⭐ on GitHub!
-
-**DataLens AI – Discover the Story Behind Your Data.**
+No license file is currently documented in this repository. Add a `LICENSE` file if you intend to grant others permission to reuse, modify, or distribute this project.
